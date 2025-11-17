@@ -2,7 +2,7 @@
 
 This project is a simple **Node.js + Express + MongoDB (Mongoose)** API.
 
-## 🚀 What We Did
+##  What I Did
 
 * Set up a basic Node.js project
 * Installed required packages: **express, mongoose, dotenv, nodemon, cors**
@@ -17,7 +17,7 @@ This project is a simple **Node.js + Express + MongoDB (Mongoose)** API.
 * Tested the API in **Postman**
 * Successfully ran the backend on: `http://localhost:5000`
 
-## 📁 How to Run the Project
+## How to Run the Project
 
 1. Install dependencies:
 
@@ -29,7 +29,7 @@ This project is a simple **Node.js + Express + MongoDB (Mongoose)** API.
    ```bash
    npm run dev
    ```
-## 📝 Environment Variable (.env)
+##  Environment Variable (.env)
 
 ```
 MONGO_URI=your_mongo_connection_string
